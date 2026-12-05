@@ -1,1 +1,641 @@
-<h1>TEST dsadsadsadd</h1>
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101820">
+<title>Vesna Gavrilović — Advokat</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@300;400;500&display=swap&subset=latin-ext" rel="stylesheet">
+<style>
+body{margin:0;background:#F6F5F2}
+a{color:#101820;text-decoration:none}a:hover{color:#8C1D2F}
+@keyframes gvMove{0%,72%{top:50%;left:50%;width:min(560px,72vw);transform:translate(-50%,-50%)}94%,100%{top:20px;left:32px;width:84px;transform:translate(0,0)}}
+@keyframes gvDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes gvUp{from{transform:translateY(60px);opacity:0}to{transform:none;opacity:1}}
+@keyframes gvFade{from{opacity:0}to{opacity:1}}
+@keyframes gvZoom{from{transform:scale(1.08)}to{transform:none}}
+@keyframes heroOut{to{transform:translateY(-120px) scale(.94);opacity:0}}
+@keyframes fillT{from{background-position:100% 0}to{background-position:0 0}}
+@keyframes clipR{from{clip-path:inset(18% 22% 18% 22%)}to{clip-path:inset(0 0 0 0)}}
+@keyframes t0{0%{opacity:0;transform:translateY(24px)}8%,30%{opacity:1;transform:none}36%,100%{opacity:0;transform:translateY(-24px)}}
+@keyframes t1{0%,36%{opacity:0;transform:translateY(24px)}42%,60%{opacity:1;transform:none}66%,100%{opacity:0;transform:translateY(-24px)}}
+@keyframes t2{0%,66%{opacity:0;transform:translateY(24px)}72%,100%{opacity:1;transform:none}}
+@keyframes f0{0%,8%{width:0}36%,100%{width:100%}}
+@keyframes f1{0%,38%{width:0}66%,100%{width:100%}}
+@keyframes f2{0%,68%{width:0}98%,100%{width:100%}}
+@keyframes vo0{0%{background:#F3F2EE;border-radius:0%;transform:rotate(0deg) scale(1)}12%,30%{background:#E6E2DA;border-radius:50%;transform:rotate(0deg) scale(1)}42%,60%{background:#D9D5CD;border-radius:0%;transform:rotate(0deg) scale(1)}72%,100%{background:#EEECE7;border-radius:50%;transform:rotate(0deg) scale(1)}}
+@keyframes vi0{0%{background:#F3F2EE;border-radius:50%;transform:rotate(0deg) scale(1);width:0%;height:0%}12%,30%{background:color-mix(in srgb, var(--acc) 20%, #FFFFFF);border-radius:50%;transform:rotate(0deg) scale(1);width:50%;height:50%}42%,60%{background:#EEECE7;border-radius:50%;transform:rotate(0deg) scale(1);width:50%;height:50%}72%,100%{background:#D9D5CD;border-radius:0%;transform:rotate(0deg) scale(1);width:50%;height:50%}}
+@keyframes vo1{0%{background:#F3F2EE;border-radius:50%;transform:rotate(0deg) scale(1)}12%,30%{background:#D9D5CD;border-radius:0%;transform:rotate(45deg) scale(0.7071)}42%,60%{background:#E6E2DA;border-radius:50%;transform:rotate(0deg) scale(1)}72%,100%{background:#D9D5CD;border-radius:0%;transform:rotate(0deg) scale(1)}}
+@keyframes vi1{0%{background:#F3F2EE;border-radius:0%;transform:rotate(0deg) scale(1);width:0%;height:0%}12%,30%{background:#EEECE7;border-radius:50%;transform:rotate(0deg) scale(1);width:50%;height:50%}42%,60%{background:color-mix(in srgb, var(--acc) 20%, #FFFFFF);border-radius:0%;transform:rotate(45deg) scale(0.7071);width:70%;height:70%}72%,100%{background:#E6E2DA;border-radius:50%;transform:rotate(0deg) scale(1);width:60%;height:60%}}
+@keyframes vo2{0%{background:#F3F2EE;border-radius:50%;transform:rotate(0deg) scale(1)}12%,30%{background:#EEECE7;border-radius:0%;transform:rotate(0deg) scale(1)}42%,60%{background:#EEECE7;border-radius:0%;transform:rotate(45deg) scale(0.7071)}72%,100%{background:color-mix(in srgb, var(--acc) 20%, #FFFFFF);border-radius:50%;transform:rotate(0deg) scale(1)}}
+@keyframes vi2{0%{background:#F3F2EE;border-radius:0%;transform:rotate(0deg) scale(1);width:0%;height:0%}12%,30%{background:#D9D5CD;border-radius:50%;transform:rotate(0deg) scale(1);width:50%;height:50%}42%,60%{background:#E6E2DA;border-radius:50%;transform:rotate(0deg) scale(1);width:50%;height:50%}72%,100%{background:#EEECE7;border-radius:50%;transform:rotate(0deg) scale(1);width:50%;height:50%}}
+@keyframes vo3{0%{background:#F3F2EE;border-radius:0%;transform:rotate(0deg) scale(1)}12%,30%{background:#D9D5CD;border-radius:50%;transform:rotate(0deg) scale(1)}42%,60%{background:#E6E2DA;border-radius:0%;transform:rotate(0deg) scale(1)}72%,100%{background:#E6E2DA;border-radius:0%;transform:rotate(45deg) scale(0.7071)}}
+@keyframes vi3{0%{background:#F3F2EE;border-radius:50%;transform:rotate(0deg) scale(1);width:0%;height:0%}12%,30%{background:#E6E2DA;border-radius:0%;transform:rotate(0deg) scale(1);width:50%;height:50%}42%,60%{background:#D9D5CD;border-radius:50%;transform:rotate(0deg) scale(1);width:50%;height:50%}72%,100%{background:#EEECE7;border-radius:0%;transform:rotate(0deg) scale(1);width:50%;height:50%}}
+@keyframes bgA{0%{border-radius:0%;transform:rotate(0deg) scale(1);background:#ECEAE4}33%{border-radius:50%;transform:rotate(0deg) scale(1);background:#E5E2DB}66%{border-radius:0%;transform:rotate(135deg) scale(0.7071);background:#ECEAE4}100%{border-radius:0%;transform:rotate(180deg) scale(1);background:#E5E2DB}}
+@keyframes bgB{0%{border-radius:50%;transform:rotate(0deg) scale(1);background:#E5E2DB}33%{border-radius:0%;transform:rotate(45deg) scale(0.7071);background:#ECEAE4}66%{border-radius:0%;transform:rotate(90deg) scale(1);background:color-mix(in srgb, var(--acc) 12%, #F6F5F2)}100%{border-radius:50%;transform:rotate(180deg) scale(1);background:#ECEAE4}}
+@keyframes bgC{0%{border-radius:0%;transform:rotate(45deg) scale(0.7071);background:#ECEAE4}33%{border-radius:0%;transform:rotate(90deg) scale(1);background:color-mix(in srgb, var(--acc) 12%, #F6F5F2)}66%{border-radius:50%;transform:rotate(90deg) scale(1);background:#E5E2DB}100%{border-radius:0%;transform:rotate(225deg) scale(0.7071);background:#ECEAE4}}
+@keyframes bgD{0%{border-radius:50%;transform:rotate(0deg) scale(1);background:#ECEAE4}33%{border-radius:0%;transform:rotate(0deg) scale(1);background:#E5E2DB}66%{border-radius:50%;transform:rotate(0deg) scale(1);background:#ECEAE4}100%{border-radius:0%;transform:rotate(135deg) scale(0.7071);background:color-mix(in srgb, var(--acc) 12%, #F6F5F2)}}
+@keyframes bgI{0%{transform:scale(0);border-radius:50%}40%{transform:scale(.55);border-radius:50%}70%{transform:scale(.35);border-radius:0%}100%{transform:scale(0);border-radius:0%}}
+.bgo,.bgi{animation:40s ease-in-out infinite alternate both}
+.oA{animation-name:bgA}.oB{animation-name:bgB}.oC{animation-name:bgC}.oD{animation-name:bgD}.bgi{animation-name:bgI}
+.segs{display:none}
+.ar{transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.pa{transition:background .4s}.pa:hover{background:#F7F6F3 !important}.pa:hover .ar,.ar-link:hover .ar{transform:translateX(8px)}
+.nc{transition:background .4s}.nc:hover{background:#FFFFFF}
+.mi:hover{color:#C9CDD2 !important}
+@supports (animation-timeline: view()){
+.bgo,.bgi{animation-duration:auto;animation-iteration-count:1;animation-direction:normal;animation-timing-function:linear;animation-timeline:scroll(root)}
+.rv{animation:gvUp linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
+.hx{animation:heroOut linear both;animation-timeline:view();animation-range:exit 0% exit 80%}
+.fill{background-image:linear-gradient(90deg,#101820 50%,#C4C1BA 50%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent !important;animation:fillT linear both;animation-timeline:view();animation-range:entry 30% cover 55%}
+.clipr{animation:clipR linear both;animation-timeline:view();animation-range:entry 0% cover 45%}
+.vs{height:3000px;view-timeline-name:--vals}
+.vsin{position:sticky;top:0;height:100vh;height:100svh;display:flex;align-items:center}
+.vt{position:relative;min-height:180px}.vtx{position:absolute;inset:0}
+.segs{display:grid}
+.vtx,.sf,.vco,.vci{animation-timing-function:linear;animation-fill-mode:both;animation-timeline:--vals;animation-range:contain 0% contain 100%}
+.x0{animation-name:t0}.x1{animation-name:t1}.x2{animation-name:t2}.s0{animation-name:f0}.s1{animation-name:f1}.s2{animation-name:f2}
+.o0{animation-name:vo0}.i0{animation-name:vi0}.o1{animation-name:vo1}.i1{animation-name:vi1}.o2{animation-name:vo2}.i2{animation-name:vi2}.o3{animation-name:vo3}.i3{animation-name:vi3}
+}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+
+body.menu-open{overflow:hidden}
+body.menu-open .mo{transform:translateY(0) !important;visibility:visible !important}
+body.menu-open .mi{transform:none !important;opacity:1 !important}
+:root{color-scheme:light}
+</style>
+
+</head>
+<body>
+
+<div style="font-family: Inter, system-ui, sans-serif; color: #101820; width: 100%; position: relative; --acc: #8C1D2F">
+<div aria-hidden="true" style="position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); align-content: start; background: #F6F5F2">
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oA" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: 0s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: 0s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oD" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -4s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -4s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oD" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -8s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -8s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oC" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -12s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -12s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oB" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -16s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -16s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oC" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: 0s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: 0s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oB" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -4s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -4s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oD" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -8s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -8s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oC" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -12s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -12s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oB" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -16s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -16s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oC" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: 0s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: 0s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oB" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -4s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -4s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oA" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -8s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -8s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oA" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -12s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -12s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oB" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -16s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -16s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oC" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: 0s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: 0s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oB" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -4s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -4s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oA" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -8s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -8s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oA" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -12s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -12s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oD" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -16s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -16s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oD" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: 0s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: 0s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oB" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -4s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -4s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oA" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -8s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -8s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oA" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -12s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -12s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oD" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -16s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -16s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oD" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: 0s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: 0s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oC" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -4s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -4s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oB" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -8s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -8s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oA" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -12s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -12s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oD" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -16s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -16s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oD" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: 0s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: 0s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oC" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -4s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -4s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oB" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -8s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -8s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oC" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -12s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -12s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oB" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -16s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -16s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oD" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: 0s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: 0s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oC" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -4s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -4s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oB" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -8s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -8s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oC" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -12s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -12s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oB" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -16s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -16s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oA" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: 0s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: 0s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oA" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -4s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -4s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oB" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -8s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -8s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oC" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -12s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -12s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oB" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -16s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -16s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oA" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: 0s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: 0s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oA" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -4s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -4s"></div>
+</div>
+
+<div style="position: relative; aspect-ratio: 1 / 1">
+<div class="bgo oD" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -8s"></div>
+<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -8s"></div>
+</div>
+
+</div>
+
+<section id="top" style="position: relative; z-index: 1; height: 860px; background: #101820; color: #FFFFFF; overflow: hidden">
+<div style="position: absolute; inset: 0; display: flex; align-items: flex-end; justify-content: flex-end; padding: 28px 40px; color: #5E6B79; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; animation: gvZoom 9s ease-out both">[Fotografija preko celog ekrana]</div>
+<a href="#top" aria-label="Vesna Gavrilović — početna" style="position: absolute; z-index: 4; top: 20px; left: 32px; width: 84px; display: block; animation: gvMove 4s cubic-bezier(.7,0,.2,1) both">
+<svg aria-hidden="true" viewBox="0 0 680 430" style="display: block; width: 100%; height: auto; overflow: visible">
+<defs>
+<clipPath id="gvClipV"><polygon points="8,10 66,10 240,352 210,415"></polygon></clipPath>
+<clipPath id="gvClipG"><path clip-rule="evenodd" d="M 455 215 m -205 0 a 205 205 0 1 0 410 0 a 205 205 0 1 0 -410 0 Z M 455 215 m -160 0 a 160 160 0 1 0 320 0 a 160 160 0 1 0 -320 0 Z"></path></clipPath>
+<clipPath id="gvClipB"><rect x="470" y="208" width="170" height="54"></rect></clipPath>
+</defs>
+<line x1="-25.4" y1="-40.0" x2="415.6" y2="235.5" pathLength="1" clip-path="url(#gvClipV)" stroke="#FFFFFF" stroke-width="9" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.15s both"></line>
+<line x1="-34.4" y1="-25.6" x2="406.6" y2="250.0" pathLength="1" clip-path="url(#gvClipV)" stroke="#FFFFFF" stroke-width="9" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.18s both"></line>
+<line x1="-43.4" y1="-11.2" x2="397.6" y2="264.4" pathLength="1" clip-path="url(#gvClipV)" stroke="#FFFFFF" stroke-width="9" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.21s both"></line>
+<line x1="-52.4" y1="3.2" x2="388.6" y2="278.8" pathLength="1" clip-path="url(#gvClipV)" stroke="#FFFFFF" stroke-width="9" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.24s both"></line>
+<line x1="-61.4" y1="17.7" x2="379.6" y2="293.2" pathLength="1" clip-path="url(#gvClipV)" stroke="#FFFFFF" stroke-width="9" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.27s both"></line>
+<line x1="-70.4" y1="32.1" x2="370.6" y2="307.6" pathLength="1" clip-path="url(#gvClipV)" stroke="#FFFFFF" stroke-width="9" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.30s both"></line>
+<line x1="-79.4" y1="46.5" x2="361.6" y2="322.0" pathLength="1" clip-path="url(#gvClipV)" stroke="#FFFFFF" stroke-width="9" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.33s both"></line>
+<line x1="-88.4" y1="60.9" x2="352.6" y2="336.5" pathLength="1" clip-path="url(#gvClipV)" stroke="#FFFFFF" stroke-width="9" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.36s both"></line>
+<line x1="-97.4" y1="75.3" x2="343.6" y2="350.9" pathLength="1" clip-path="url(#gvClipV)" stroke="#FFFFFF" stroke-width="9" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.39s both"></line>
+<line x1="-106.4" y1="89.7" x2="334.5" y2="365.3" pathLength="1" clip-path="url(#gvClipV)" stroke="#FFFFFF" stroke-width="9" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.42s both"></line>
+<line x1="-115.4" y1="104.2" x2="325.5" y2="379.7" pathLength="1" clip-path="url(#gvClipV)" stroke="#FFFFFF" stroke-width="9" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.45s both"></line>
+<line x1="-124.5" y1="118.6" x2="316.5" y2="394.1" pathLength="1" clip-path="url(#gvClipV)" stroke="#FFFFFF" stroke-width="9" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.48s both"></line>
+<line x1="-133.5" y1="133.0" x2="307.5" y2="408.5" pathLength="1" clip-path="url(#gvClipV)" stroke="#FFFFFF" stroke-width="9" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.51s both"></line>
+<line x1="-142.5" y1="147.4" x2="298.5" y2="423.0" pathLength="1" clip-path="url(#gvClipV)" stroke="#FFFFFF" stroke-width="9" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.54s both"></line>
+<line x1="-151.5" y1="161.8" x2="289.5" y2="437.4" pathLength="1" clip-path="url(#gvClipV)" stroke="#FFFFFF" stroke-width="9" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.57s both"></line>
+<line x1="-160.5" y1="176.2" x2="280.5" y2="451.8" pathLength="1" clip-path="url(#gvClipV)" stroke="#FFFFFF" stroke-width="9" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.60s both"></line>
+<line x1="374.4" y1="90.9" x2="336.8" y2="33.0" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.55s both"></line>
+<line x1="390.1" y1="82.0" x2="359.9" y2="20.0" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.59s both"></line>
+<line x1="406.8" y1="75.1" x2="384.4" y2="9.8" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.62s both"></line>
+<line x1="424.2" y1="70.2" x2="409.9" y2="2.7" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.66s both"></line>
+<line x1="442.1" y1="67.6" x2="436.1" y2="-1.2" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.69s both"></line>
+<line x1="460.2" y1="67.1" x2="462.6" y2="-1.9" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.73s both"></line>
+<line x1="478.2" y1="68.8" x2="488.9" y2="0.7" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.76s both"></line>
+<line x1="495.8" y1="72.7" x2="514.8" y2="6.4" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.80s both"></line>
+<line x1="512.8" y1="78.8" x2="539.8" y2="15.3" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.83s both"></line>
+<line x1="529.0" y1="86.8" x2="563.5" y2="27.1" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.87s both"></line>
+<line x1="544.1" y1="96.8" x2="585.6" y2="41.7" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.90s both"></line>
+<line x1="557.8" y1="108.5" x2="605.7" y2="58.9" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.94s both"></line>
+<line x1="570.0" y1="121.9" x2="623.6" y2="78.4" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 0.97s both"></line>
+<line x1="603.0" y1="215.0" x2="672.0" y2="215.0" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.01s both"></line>
+<line x1="601.9" y1="233.0" x2="670.4" y2="241.4" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.04s both"></line>
+<line x1="598.6" y1="250.8" x2="665.6" y2="267.5" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.08s both"></line>
+<line x1="593.2" y1="268.0" x2="657.6" y2="292.8" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.11s both"></line>
+<line x1="585.7" y1="284.5" x2="646.6" y2="316.9" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.15s both"></line>
+<line x1="576.2" y1="299.9" x2="632.8" y2="339.5" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.18s both"></line>
+<line x1="565.0" y1="314.0" x2="616.3" y2="360.2" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.22s both"></line>
+<line x1="552.1" y1="326.7" x2="597.4" y2="378.8" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.25s both"></line>
+<line x1="537.8" y1="337.7" x2="576.3" y2="394.9" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.29s both"></line>
+<line x1="522.2" y1="346.9" x2="553.5" y2="408.3" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.32s both"></line>
+<line x1="505.6" y1="354.1" x2="529.2" y2="418.9" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.35s both"></line>
+<line x1="488.3" y1="359.2" x2="503.8" y2="426.4" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.39s both"></line>
+<line x1="470.5" y1="362.2" x2="477.7" y2="430.8" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.43s both"></line>
+<line x1="452.4" y1="363.0" x2="451.2" y2="432.0" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.46s both"></line>
+<line x1="434.4" y1="361.6" x2="424.8" y2="429.9" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.50s both"></line>
+<line x1="416.7" y1="358.0" x2="398.8" y2="424.6" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.53s both"></line>
+<line x1="399.6" y1="352.2" x2="373.7" y2="416.2" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.57s both"></line>
+<line x1="383.2" y1="344.4" x2="349.8" y2="404.8" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.60s both"></line>
+<line x1="368.0" y1="334.7" x2="327.5" y2="390.6" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.64s both"></line>
+<line x1="354.1" y1="323.2" x2="307.0" y2="373.7" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.67s both"></line>
+<line x1="341.6" y1="310.1" x2="288.8" y2="354.5" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.71s both"></line>
+<line x1="330.9" y1="295.6" x2="273.0" y2="333.2" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.74s both"></line>
+<line x1="322.0" y1="279.9" x2="260.0" y2="310.1" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.78s both"></line>
+<line x1="315.1" y1="263.2" x2="249.8" y2="285.6" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.81s both"></line>
+<line x1="310.2" y1="245.8" x2="242.7" y2="260.1" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.85s both"></line>
+<line x1="307.6" y1="227.9" x2="238.8" y2="233.9" pathLength="1" clip-path="url(#gvClipG)" stroke="#FFFFFF" stroke-width="12" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.88s both"></line>
+<line x1="470.0" y1="270.0" x2="510.0" y2="200.0" pathLength="1" clip-path="url(#gvClipB)" stroke="#FFFFFF" stroke-width="9" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.92s both"></line>
+<line x1="487.0" y1="270.0" x2="527.0" y2="200.0" pathLength="1" clip-path="url(#gvClipB)" stroke="#FFFFFF" stroke-width="9" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.95s both"></line>
+<line x1="504.0" y1="270.0" x2="544.0" y2="200.0" pathLength="1" clip-path="url(#gvClipB)" stroke="#FFFFFF" stroke-width="9" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 1.98s both"></line>
+<line x1="521.0" y1="270.0" x2="561.0" y2="200.0" pathLength="1" clip-path="url(#gvClipB)" stroke="#FFFFFF" stroke-width="9" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 2.01s both"></line>
+<line x1="538.0" y1="270.0" x2="578.0" y2="200.0" pathLength="1" clip-path="url(#gvClipB)" stroke="#FFFFFF" stroke-width="9" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 2.04s both"></line>
+<line x1="555.0" y1="270.0" x2="595.0" y2="200.0" pathLength="1" clip-path="url(#gvClipB)" stroke="#FFFFFF" stroke-width="9" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 2.07s both"></line>
+<line x1="572.0" y1="270.0" x2="612.0" y2="200.0" pathLength="1" clip-path="url(#gvClipB)" stroke="#FFFFFF" stroke-width="9" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 2.10s both"></line>
+<line x1="589.0" y1="270.0" x2="629.0" y2="200.0" pathLength="1" clip-path="url(#gvClipB)" stroke="#FFFFFF" stroke-width="9" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 2.13s both"></line>
+<line x1="606.0" y1="270.0" x2="646.0" y2="200.0" pathLength="1" clip-path="url(#gvClipB)" stroke="#FFFFFF" stroke-width="9" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 2.16s both"></line>
+<line x1="623.0" y1="270.0" x2="663.0" y2="200.0" pathLength="1" clip-path="url(#gvClipB)" stroke="#FFFFFF" stroke-width="9" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 2.19s both"></line>
+<line x1="640.0" y1="270.0" x2="680.0" y2="200.0" pathLength="1" clip-path="url(#gvClipB)" stroke="#FFFFFF" stroke-width="9" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 2.22s both"></line>
+<line x1="657.0" y1="270.0" x2="697.0" y2="200.0" pathLength="1" clip-path="url(#gvClipB)" stroke="#FFFFFF" stroke-width="9" style="stroke-dasharray: 1; stroke-dashoffset: 0; animation: gvDraw 0.55s cubic-bezier(.2,.7,.2,1) 2.25s both"></line>
+</svg>
+</a>
+<header style="position: fixed; top: 0; left: 0; right: 0; z-index: 20; pointer-events: none; padding: 24px 32px; display: flex; align-items: center; justify-content: space-between; gap: 16px; animation: gvFade 0.8s 3.4s both">
+<span aria-hidden="true" style="width: 84px; height: 44px"></span>
+<button type="button" onclick="openMenu()" style="pointer-events: auto; display: inline-flex; align-items: center; min-height: 44px; padding: 0 24px; border: 0; border-radius: 999px; background: #000000; color: #FFFFFF; font: 500 17px Inter, sans-serif; cursor: pointer">Meni</button>
+<a href="#top" aria-label="Jezik: srpski (promeni na engleski)" style="pointer-events: auto; width: 44px; height: 44px; border-radius: 50%; background: #000000; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 600; letter-spacing: 0.06em">SR</a>
+</header>
+<div class="hx" style="position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 0 24px; text-align: center">
+<h1 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 400; font-size: clamp(36px, 5vw, 64px); line-height: 1.12; letter-spacing: -0.01em; animation: gvUp 1s cubic-bezier(.2,.7,.2,1) 3.2s both">Vesna Gavrilović</h1>
+<span style="font-size: 13px; letter-spacing: 0.22em; text-transform: uppercase; color: #C9CDD2; animation: gvUp 1s cubic-bezier(.2,.7,.2,1) 3.4s both">Advokat</span>
+</div>
+<a href="#uvod" aria-label="Skroluj dalje" style="position: absolute; z-index: 3; bottom: 32px; left: 50%; margin-left: -22px; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; color: #FFFFFF; animation: gvFade 0.8s 3.8s both">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a>
+</section>
+
+
+<div class="mo" style="position: fixed; inset: 0; z-index: 30; background: #101820; color: #FFFFFF; display: flex; flex-direction: column; padding: 24px 32px 48px; box-sizing: border-box; overflow-y: auto; transform: translateY(-100%); visibility: hidden; transition: transform 0.7s cubic-bezier(.7,0,.2,1), visibility 0.7s">
+<div style="display: flex; justify-content: flex-end">
+<button type="button" onclick="closeMenu()" aria-label="Zatvori meni" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #5A6470; background: transparent; color: #FFFFFF; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div>
+<nav aria-label="Glavni meni" style="flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 8px; max-width: 1280px; width: 100%; margin: 0 auto">
+
+<a href="#oblasti" onclick="closeMenu()" class="mi" style="display: flex; align-items: baseline; gap: 24px; padding: 14px 0; border-bottom: 1px solid #2E3B4A; color: #FFFFFF; font-family: 'Inter Tight', sans-serif; font-weight: 300; font-size: clamp(36px, 5.5vw, 72px); line-height: 1.1; transform: translateY(40px); opacity: 0; transition: transform 0.8s cubic-bezier(.2,.7,.2,1) 0.35s, opacity 0.8s 0.35s"><span style="font-family: Inter, sans-serif; font-size: 14px; font-weight: 600; color: #8C1D2F">01</span>Oblasti prakse</a>
+
+<a href="#vrednosti" onclick="closeMenu()" class="mi" style="display: flex; align-items: baseline; gap: 24px; padding: 14px 0; border-bottom: 1px solid #2E3B4A; color: #FFFFFF; font-family: 'Inter Tight', sans-serif; font-weight: 300; font-size: clamp(36px, 5.5vw, 72px); line-height: 1.1; transform: translateY(40px); opacity: 0; transition: transform 0.8s cubic-bezier(.2,.7,.2,1) 0.42s, opacity 0.8s 0.42s"><span style="font-family: Inter, sans-serif; font-size: 14px; font-weight: 600; color: #8C1D2F">02</span>O kancelariji</a>
+
+<a href="#advokatica" onclick="closeMenu()" class="mi" style="display: flex; align-items: baseline; gap: 24px; padding: 14px 0; border-bottom: 1px solid #2E3B4A; color: #FFFFFF; font-family: 'Inter Tight', sans-serif; font-weight: 300; font-size: clamp(36px, 5.5vw, 72px); line-height: 1.1; transform: translateY(40px); opacity: 0; transition: transform 0.8s cubic-bezier(.2,.7,.2,1) 0.49s, opacity 0.8s 0.49s"><span style="font-family: Inter, sans-serif; font-size: 14px; font-weight: 600; color: #8C1D2F">03</span>O meni</a>
+
+<a href="#novosti" onclick="closeMenu()" class="mi" style="display: flex; align-items: baseline; gap: 24px; padding: 14px 0; border-bottom: 1px solid #2E3B4A; color: #FFFFFF; font-family: 'Inter Tight', sans-serif; font-weight: 300; font-size: clamp(36px, 5.5vw, 72px); line-height: 1.1; transform: translateY(40px); opacity: 0; transition: transform 0.8s cubic-bezier(.2,.7,.2,1) 0.56s, opacity 0.8s 0.56s"><span style="font-family: Inter, sans-serif; font-size: 14px; font-weight: 600; color: #8C1D2F">04</span>Novosti</a>
+
+<a href="#kontakt" onclick="closeMenu()" class="mi" style="display: flex; align-items: baseline; gap: 24px; padding: 14px 0; border-bottom: 1px solid #2E3B4A; color: #FFFFFF; font-family: 'Inter Tight', sans-serif; font-weight: 300; font-size: clamp(36px, 5.5vw, 72px); line-height: 1.1; transform: translateY(40px); opacity: 0; transition: transform 0.8s cubic-bezier(.2,.7,.2,1) 0.63s, opacity 0.8s 0.63s"><span style="font-family: Inter, sans-serif; font-size: 14px; font-weight: 600; color: #8C1D2F">05</span>Kontakt</a>
+
+</nav>
+</div>
+
+<section id="uvod" style="position: relative; z-index: 1; background: transparent">
+<div style="max-width: 1280px; margin: 0 auto; padding: 120px 40px 40px; display: flex; flex-direction: column; gap: 28px">
+<h2 class="fill" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 300; font-size: clamp(36px, 4.5vw, 60px); line-height: 1.08; letter-spacing: -0.015em; max-width: 900px">Fokus na detalj koji ne gubi iz vida celinu.</h2>
+<p class="rv" style="margin: 0; font-size: 19px; line-height: 1.65; color: #4A4F56; max-width: 680px">Pružamo pravni savet i zastupanje fizičkim i pravnim licima — razumljivo, diskretno i bez nepotrebnih komplikacija. Kako možemo da vam pomognemo?</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<a href="#oblasti" style="display: inline-flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 28px; background: #8C1D2F; color: #FFFFFF; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase">Oblasti prakse
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a href="#kontakt" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border: 1px solid #101820; color: #101820; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase">Zakažite konsultacije</a>
+</div>
+</div>
+</section>
+
+<section id="vrednosti" class="vs" style="position: relative; z-index: 1; background: #FFFFFF">
+<div class="vsin">
+<div style="max-width: 1280px; width: 100%; box-sizing: border-box; margin: 0 auto; padding: 64px 40px; display: flex; flex-direction: column; gap: 40px">
+<div aria-hidden="true" style="width: min(400px, 38vh, 80vw); aspect-ratio: 1 / 1; margin: 0 auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr))">
+
+<div style="position: relative">
+<div class="vco o0" style="position: absolute; inset: 0; background: #E6E2DA; border-radius: 50%; transform: rotate(0deg) scale(1)"></div>
+<div class="vci i0" style="position: absolute; inset: 0; margin: auto; width: 50%; height: 50%; background: #EEECE7; border-radius: 50%; transform: rotate(0deg) scale(1)"></div>
+</div>
+
+<div style="position: relative">
+<div class="vco o1" style="position: absolute; inset: 0; background: #D9D5CD; border-radius: 0%; transform: rotate(45deg) scale(0.7071)"></div>
+<div class="vci i1" style="position: absolute; inset: 0; margin: auto; width: 50%; height: 50%; background: #EEECE7; border-radius: 50%; transform: rotate(0deg) scale(1)"></div>
+</div>
+
+<div style="position: relative">
+<div class="vco o2" style="position: absolute; inset: 0; background: #EEECE7; border-radius: 0%; transform: rotate(0deg) scale(1)"></div>
+<div class="vci i2" style="position: absolute; inset: 0; margin: auto; width: 50%; height: 50%; background: #D9D5CD; border-radius: 50%; transform: rotate(0deg) scale(1)"></div>
+</div>
+
+<div style="position: relative">
+<div class="vco o3" style="position: absolute; inset: 0; background: #D9D5CD; border-radius: 50%; transform: rotate(0deg) scale(1)"></div>
+<div class="vci i3" style="position: absolute; inset: 0; margin: auto; width: 50%; height: 50%; background: #E6E2DA; border-radius: 0%; transform: rotate(0deg) scale(1)"></div>
+</div>
+
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 64px; align-items: flex-start">
+<h2 style="flex: 1 1 300px; margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 300; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1; letter-spacing: -0.015em">Zato što vrednosti znače.</h2>
+<div class="vt" style="flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 32px">
+
+<div class="vtx x0" style="display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-size: 32px; font-weight: 400">Posvećenost</h3>
+<p style="margin: 0; font-size: 18px; line-height: 1.65; color: #4A4F56; max-width: 600px">Vaš predmet nije broj u nizu. Vreme i pažnju posvećujemo svakom detalju koji može da utiče na ishod.</p>
+<span style="font-size: 16px; color: #4A4F56">1 / 3</span>
+</div>
+
+<div class="vtx x1" style="display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-size: 32px; font-weight: 400">Diskrecija</h3>
+<p style="margin: 0; font-size: 18px; line-height: 1.65; color: #4A4F56; max-width: 600px">Poverljivost je temelj odnosa advokata i klijenta. Ono što podelite sa nama ostaje zaštićeno.</p>
+<span style="font-size: 16px; color: #4A4F56">2 / 3</span>
+</div>
+
+<div class="vtx x2" style="display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-size: 32px; font-weight: 400">Jasnoća</h3>
+<p style="margin: 0; font-size: 18px; line-height: 1.65; color: #4A4F56; max-width: 600px">Pravo objašnjavamo jednostavnim jezikom, da biste uvek znali gde ste, koje su opcije i šta sledi.</p>
+<span style="font-size: 16px; color: #4A4F56">3 / 3</span>
+</div>
+
+</div>
+</div>
+<div class="segs" aria-hidden="true" style="grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+
+<span style="display: block; height: 2px; background: #DEDBD5; position: relative; overflow: hidden"><span class="sf s0" style="position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: #101820"></span></span>
+
+<span style="display: block; height: 2px; background: #DEDBD5; position: relative; overflow: hidden"><span class="sf s1" style="position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: #101820"></span></span>
+
+<span style="display: block; height: 2px; background: #DEDBD5; position: relative; overflow: hidden"><span class="sf s2" style="position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: #101820"></span></span>
+
+</div>
+</div>
+</div>
+</section>
+
+<section id="oblasti" style="position: relative; z-index: 1; background: transparent">
+<div style="max-width: 1280px; margin: 0 auto; padding: 120px 40px; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<span style="font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #8C1D2F; font-weight: 600">Ekspertiza</span>
+<h2 class="rv" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 300; font-size: clamp(36px, 4.5vw, 60px); line-height: 1.08; letter-spacing: -0.015em">Oblasti prakse</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1px; background: #D9D6CF; border: 1px solid #D9D6CF">
+
+<a href="#kontakt" class="pa rv" style="background: #FFFFFF; padding: 40px 36px; min-height: 200px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-size: 26px; font-weight: 400; color: #101820">Privredno pravo</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4F56">Osnivanje i statusne promene privrednih društava, ugovori i savetovanje u poslovanju.</p>
+</div>
+<span class="ar" style="display: inline-flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #8C1D2F">Saznajte više
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+</a>
+
+<a href="#kontakt" class="pa rv" style="background: #FFFFFF; padding: 40px 36px; min-height: 200px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-size: 26px; font-weight: 400; color: #101820">Radno pravo</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4F56">Ugovori o radu, otkazi, radni sporovi i zaštita prava zaposlenih i poslodavaca.</p>
+</div>
+<span class="ar" style="display: inline-flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #8C1D2F">Saznajte više
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+</a>
+
+<a href="#kontakt" class="pa rv" style="background: #FFFFFF; padding: 40px 36px; min-height: 200px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-size: 26px; font-weight: 400; color: #101820">Porodično pravo</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4F56">Razvod braka, starateljstvo, izdržavanje i imovinski odnosi supružnika i partnera.</p>
+</div>
+<span class="ar" style="display: inline-flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #8C1D2F">Saznajte više
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+</a>
+
+<a href="#kontakt" class="pa rv" style="background: #FFFFFF; padding: 40px 36px; min-height: 200px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-size: 26px; font-weight: 400; color: #101820">Nekretnine</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4F56">Kupoprodaja, provera dokumentacije, upis u katastar i zakupni odnosi.</p>
+</div>
+<span class="ar" style="display: inline-flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #8C1D2F">Saznajte više
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+</a>
+
+<a href="#kontakt" class="pa rv" style="background: #FFFFFF; padding: 40px 36px; min-height: 200px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-size: 26px; font-weight: 400; color: #101820">Ugovori i obligacije</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4F56">Izrada i pregled ugovora, naknada štete i naplata potraživanja.</p>
+</div>
+<span class="ar" style="display: inline-flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #8C1D2F">Saznajte više
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+</a>
+
+<a href="#kontakt" class="pa rv" style="background: #FFFFFF; padding: 40px 36px; min-height: 200px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-size: 26px; font-weight: 400; color: #101820">Parnični postupci</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4F56">Zastupanje pred sudovima i drugim organima u svim fazama postupka.</p>
+</div>
+<span class="ar" style="display: inline-flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #8C1D2F">Saznajte više
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+</a>
+
+</div>
+</div>
+</section>
+
+<section id="advokatica" style="position: relative; z-index: 1; background: transparent">
+<div style="max-width: 1280px; margin: 0 auto; padding: 120px 40px; display: flex; flex-wrap: wrap; gap: 72px; align-items: center">
+<div class="clipr" style="flex: 1 1 380px; height: 520px; background: #E9E7E2; display: flex; align-items: center; justify-content: center; color: #6A6F76; font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; text-align: center">[Portret — Vesna Gavrilović]</div>
+<div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<span style="font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #8C1D2F; font-weight: 600">Advokat</span>
+<h2 class="rv" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 300; font-size: clamp(36px, 4.5vw, 60px); line-height: 1.08; letter-spacing: -0.015em">Vesna Gavrilović</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.7; color: #4A4F56; max-width: 600px">[Kratka biografija: obrazovanje, godine iskustva, članstvo u Advokatskoj komori, oblasti u kojima je najjača i zašto se bavi advokaturom.]</p>
+<div style="display: flex; flex-wrap: wrap; gap: 40px; padding-top: 16px; border-top: 1px solid #E4E2DD">
+<div style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #6A6F76">Jezici</span><span style="font-size: 16px">[SRPSKI, ENGLESKI]</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #6A6F76">Komora</span><span style="font-size: 16px">[ADVOKATSKA KOMORA]</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="novosti" style="position: relative; z-index: 1; background: transparent">
+<div style="max-width: 1280px; margin: 0 auto; padding: 200px 40px 160px">
+<h2 class="rv" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 400; font-size: clamp(56px, 8vw, 112px); line-height: 1; letter-spacing: -0.01em; text-transform: uppercase">Novosti</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); border-top: 1px solid #D5D3CE">
+
+<a href="#novosti" class="nc rv" style="min-height: 380px; box-sizing: border-box; padding: 32px 24px; border-right: 1px solid #D5D3CE; display: flex; flex-direction: column; justify-content: space-between; gap: 40px; color: #101820">
+<span style="text-align: center; font-size: 17px; letter-spacing: 0.06em; text-transform: uppercase; line-height: 1.4">Novost<br>[DATUM]</span>
+<span style="font-family: 'Inter Tight', sans-serif; font-size: 24px; line-height: 1.3">[Naslov vesti ili stručnog teksta]</span>
+</a>
+
+<a href="#novosti" class="nc rv" style="min-height: 380px; box-sizing: border-box; padding: 32px 24px; border-right: 1px solid #D5D3CE; display: flex; flex-direction: column; justify-content: space-between; gap: 40px; color: #101820">
+<span style="text-align: center; font-size: 17px; letter-spacing: 0.06em; text-transform: uppercase; line-height: 1.4">Uvid<br>[DATUM]</span>
+<span style="font-family: 'Inter Tight', sans-serif; font-size: 24px; line-height: 1.3">[Naslov kratke analize izmene propisa]</span>
+</a>
+
+<a href="#novosti" class="nc rv" style="min-height: 380px; box-sizing: border-box; padding: 32px 24px; border-right: 1px solid #D5D3CE; display: flex; flex-direction: column; justify-content: space-between; gap: 40px; color: #101820">
+<span style="text-align: center; font-size: 17px; letter-spacing: 0.06em; text-transform: uppercase; line-height: 1.4">Novost<br>[DATUM]</span>
+<span style="font-family: 'Inter Tight', sans-serif; font-size: 24px; line-height: 1.3">[Naslov obaveštenja o kancelariji]</span>
+</a>
+
+</div>
+<div style="max-width: 1280px; margin: 0 auto; padding: 48px 40px 120px; display: flex; justify-content: flex-end">
+<a href="#novosti" class="ar-link" style="display: inline-flex; align-items: center; gap: 12px; min-height: 44px; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #101820"><span class="ar" style="width: 44px; height: 44px; border-radius: 50%; background: #101820; color: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>Sve novosti</a>
+</div>
+</section>
+
+<section id="kontakt" style="position: relative; z-index: 1; background: #101820; color: #FFFFFF">
+<div style="max-width: 1280px; margin: 0 auto; padding: 120px 40px 64px; display: flex; flex-direction: column; gap: 80px">
+<div style="display: flex; flex-wrap: wrap; gap: 48px; justify-content: space-between; align-items: flex-end">
+<h2 class="rv" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 300; font-size: clamp(40px, 5vw, 72px); line-height: 1.05; letter-spacing: -0.02em; max-width: 720px">Razgovarajmo o vašem slučaju.</h2>
+<a href="mailto:vesna.gavrilovic@yahoo.com" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; background: #8C1D2F; color: #FFFFFF; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase">Zakažite konsultacije</a>
+</div>
+<div class="rv" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 40px; padding-top: 40px; border-top: 1px solid #2E3B4A">
+<div style="display: flex; flex-direction: column; gap: 10px"><span style="font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #9AA4AF">Adresa</span><span style="font-size: 16px; line-height: 1.6; color: #E6E8EB">[ULICA I BROJ]<br>[POŠTANSKI BROJ, GRAD]</span></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><span style="font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #9AA4AF">Telefon</span><a href="tel:+381603030703" style="font-size: 16px; color: #E6E8EB">060 30 30 703</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><span style="font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #9AA4AF">E-pošta</span><a href="mailto:vesna.gavrilovic@yahoo.com" style="font-size: 16px; color: #E6E8EB; overflow-wrap: anywhere">vesna.gavrilovic@yahoo.com</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><span style="font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #9AA4AF">Radno vreme</span><span style="font-size: 16px; line-height: 1.6; color: #E6E8EB">[PON–PET, 09–17h]</span></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px 32px; justify-content: space-between; padding-top: 32px; border-top: 1px solid #2E3B4A; font-size: 13px; color: #9AA4AF">
+<span>© 2026 Vesna Gavrilović, advokat</span>
+<div style="display: flex; flex-wrap: wrap; gap: 24px"><a href="#top" style="color: #C9CDD2">Pravna napomena</a><a href="#top" style="color: #C9CDD2">Politika privatnosti</a><a href="#top" style="color: #C9CDD2">LinkedIn</a></div>
+</div>
+</div>
+</section>
+
+</div>
+
+<script>
+{
+  window.openMenu = function () { document.body.classList.add('menu-open'); };
+  window.closeMenu = function () { document.body.classList.remove('menu-open'); };
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') window.closeMenu(); });
+}
+</script>
+</body>
+</html>
