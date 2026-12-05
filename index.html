@@ -33,20 +33,18 @@ a{color:#101820;text-decoration:none}a:hover{color:#8C1D2F}
 @keyframes vi2{0%{background:#F3F2EE;border-radius:0%;transform:rotate(0deg) scale(1);width:0%;height:0%}12%,30%{background:#D9D5CD;border-radius:50%;transform:rotate(0deg) scale(1);width:50%;height:50%}42%,60%{background:#E6E2DA;border-radius:50%;transform:rotate(0deg) scale(1);width:50%;height:50%}72%,100%{background:#EEECE7;border-radius:50%;transform:rotate(0deg) scale(1);width:50%;height:50%}}
 @keyframes vo3{0%{background:#F3F2EE;border-radius:0%;transform:rotate(0deg) scale(1)}12%,30%{background:#D9D5CD;border-radius:50%;transform:rotate(0deg) scale(1)}42%,60%{background:#E6E2DA;border-radius:0%;transform:rotate(0deg) scale(1)}72%,100%{background:#E6E2DA;border-radius:0%;transform:rotate(45deg) scale(0.7071)}}
 @keyframes vi3{0%{background:#F3F2EE;border-radius:50%;transform:rotate(0deg) scale(1);width:0%;height:0%}12%,30%{background:#E6E2DA;border-radius:0%;transform:rotate(0deg) scale(1);width:50%;height:50%}42%,60%{background:#D9D5CD;border-radius:50%;transform:rotate(0deg) scale(1);width:50%;height:50%}72%,100%{background:#EEECE7;border-radius:0%;transform:rotate(0deg) scale(1);width:50%;height:50%}}
-@keyframes bgA{0%{border-radius:0%;transform:rotate(0deg) scale(1);background:#ECEAE4}33%{border-radius:50%;transform:rotate(0deg) scale(1);background:#E5E2DB}66%{border-radius:0%;transform:rotate(135deg) scale(0.7071);background:#ECEAE4}100%{border-radius:0%;transform:rotate(180deg) scale(1);background:#E5E2DB}}
-@keyframes bgB{0%{border-radius:50%;transform:rotate(0deg) scale(1);background:#E5E2DB}33%{border-radius:0%;transform:rotate(45deg) scale(0.7071);background:#ECEAE4}66%{border-radius:0%;transform:rotate(90deg) scale(1);background:color-mix(in srgb, var(--acc) 12%, #F6F5F2)}100%{border-radius:50%;transform:rotate(180deg) scale(1);background:#ECEAE4}}
-@keyframes bgC{0%{border-radius:0%;transform:rotate(45deg) scale(0.7071);background:#ECEAE4}33%{border-radius:0%;transform:rotate(90deg) scale(1);background:color-mix(in srgb, var(--acc) 12%, #F6F5F2)}66%{border-radius:50%;transform:rotate(90deg) scale(1);background:#E5E2DB}100%{border-radius:0%;transform:rotate(225deg) scale(0.7071);background:#ECEAE4}}
-@keyframes bgD{0%{border-radius:50%;transform:rotate(0deg) scale(1);background:#ECEAE4}33%{border-radius:0%;transform:rotate(0deg) scale(1);background:#E5E2DB}66%{border-radius:50%;transform:rotate(0deg) scale(1);background:#ECEAE4}100%{border-radius:0%;transform:rotate(135deg) scale(0.7071);background:color-mix(in srgb, var(--acc) 12%, #F6F5F2)}}
-@keyframes bgI{0%{transform:scale(0);border-radius:50%}40%{transform:scale(.55);border-radius:50%}70%{transform:scale(.35);border-radius:0%}100%{transform:scale(0);border-radius:0%}}
-.bgo,.bgi{animation:40s ease-in-out infinite alternate both}
-.oA{animation-name:bgA}.oB{animation-name:bgB}.oC{animation-name:bgC}.oD{animation-name:bgD}.bgi{animation-name:bgI}
+.bgx{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;background:#F6F5F2}
+.bg-cols{position:absolute;inset:0;max-width:1440px;margin:0 auto;padding:0 32px;background:repeating-linear-gradient(90deg,transparent 0 calc(25% - 1px),rgba(16,24,32,.06) calc(25% - 1px) 25%);background-clip:content-box;border-left:1px solid rgba(16,24,32,.06);box-sizing:border-box}
+.bg-ring{position:absolute;width:min(1100px,110vw);aspect-ratio:1;right:-28vw;top:8vh}
+@keyframes ringDrift{from{transform:translateY(0) rotate(0deg)}to{transform:translateY(-30vh) rotate(120deg)}}
+.bg-grain{position:absolute;inset:0;opacity:.35;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .53 0 0 0 0 .5 0 0 0 .18 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 .segs{display:none}
 .ar{transition:transform .4s cubic-bezier(.2,.7,.2,1)}
 .pa{transition:background .4s}.pa:hover{background:#F7F6F3 !important}.pa:hover .ar,.ar-link:hover .ar{transform:translateX(8px)}
 .nc{transition:background .4s}.nc:hover{background:#FFFFFF}
 .mi:hover{color:#C9CDD2 !important}
 @supports (animation-timeline: view()){
-.bgo,.bgi{animation-duration:auto;animation-iteration-count:1;animation-direction:normal;animation-timing-function:linear;animation-timeline:scroll(root)}
+.bg-ring{animation:ringDrift linear both;animation-timeline:scroll(root)}
 .rv{animation:gvUp linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
 .hx{animation:heroOut linear both;animation-timeline:view();animation-range:exit 0% exit 80%}
 .fill{background-image:linear-gradient(90deg,#101820 50%,#C4C1BA 50%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent !important;animation:fillT linear both;animation-timeline:view();animation-range:entry 30% cover 55%}
@@ -71,248 +69,14 @@ body.menu-open .mi{transform:none !important;opacity:1 !important}
 <body>
 
 <div style="font-family: Inter, system-ui, sans-serif; color: #101820; width: 100%; position: relative; --acc: #8C1D2F">
-<div aria-hidden="true" style="position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); align-content: start; background: #F6F5F2">
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oA" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: 0s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: 0s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oD" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -4s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -4s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oD" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -8s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -8s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oC" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -12s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -12s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oB" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -16s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -16s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oC" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: 0s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: 0s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oB" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -4s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -4s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oD" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -8s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -8s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oC" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -12s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -12s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oB" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -16s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -16s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oC" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: 0s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: 0s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oB" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -4s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -4s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oA" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -8s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -8s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oA" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -12s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -12s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oB" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -16s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -16s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oC" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: 0s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: 0s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oB" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -4s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -4s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oA" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -8s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -8s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oA" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -12s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -12s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oD" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -16s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -16s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oD" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: 0s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: 0s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oB" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -4s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -4s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oA" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -8s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -8s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oA" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -12s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -12s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oD" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -16s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -16s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oD" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: 0s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: 0s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oC" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -4s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -4s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oB" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -8s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -8s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oA" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -12s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -12s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oD" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -16s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -16s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oD" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: 0s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: 0s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oC" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -4s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -4s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oB" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -8s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -8s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oC" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -12s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -12s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oB" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -16s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -16s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oD" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: 0s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: 0s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oC" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -4s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -4s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oB" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -8s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -8s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oC" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -12s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -12s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oB" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -16s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -16s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oA" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: 0s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: 0s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oA" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -4s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -4s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oB" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -8s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -8s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oC" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -12s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -12s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oB" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -16s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -16s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oA" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: 0s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: 0s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oA" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -4s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -4s"></div>
-</div>
-
-<div style="position: relative; aspect-ratio: 1 / 1">
-<div class="bgo oD" style="position: absolute; inset: 0; background: #ECEAE4; animation-delay: -8s"></div>
-<div class="bgi" style="position: absolute; inset: 0; background: #F6F5F2; transform: scale(0); animation-delay: -8s"></div>
-</div>
-
+<div aria-hidden="true" class="bgx">
+<div class="bg-cols"></div>
+<svg class="bg-ring" viewBox="0 0 1000 1000">
+<circle cx="500" cy="500" r="480" fill="none" stroke="#101820" stroke-opacity=".07" stroke-width="1"></circle>
+<circle cx="500" cy="500" r="372" fill="none" stroke="#101820" stroke-opacity=".05" stroke-width="1"></circle>
+<path d="M500 20 A480 480 0 0 1 980 500" fill="none" stroke="#8C1D2F" stroke-opacity=".28" stroke-width="1.5"></path>
+</svg>
+<div class="bg-grain"></div>
 </div>
 
 <section id="top" style="position: relative; z-index: 1; height: 860px; background: #101820; color: #FFFFFF; overflow: hidden">
